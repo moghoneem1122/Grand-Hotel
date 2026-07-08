@@ -90,7 +90,7 @@ Just a Tap Away</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="991.60305343511448" y="-2.1126760563380285"/>
+            <point key="canvasLocation" x="883" y="-2"/>
         </scene>
         <!--Log In View Controller-->
         <scene sceneID="kGr-EB-mwY">
